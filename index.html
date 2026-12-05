@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f4c5c">
+<title>9 new waterfront houses within 90 minutes of Navion, Raleigh</title>
+<style>
+:root {
+  --ink: #1b2830;
+  --muted: #52636c;
+  --bg: #e6eef0;
+  --card: #ffffff;
+  --water: #0f4c5c;
+  --water-2: #1a7484;
+  --line: #d3e0e4;
+  --sand: #f6f3ec;
+  --warn-bg: #fff5e8;
+  --warn: #8a4f10;
+  --chip: #e5f2f4;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.45;
+}
+a { color: var(--water-2); }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--water);
+  color: #fff;
+  padding: 12px 16px 14px;
+}
+.topbar p { margin: 0; }
+.topbar .eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+.topbar h1 {
+  margin: 2px 0 0;
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 650;
+}
+main { max-width: 720px; margin: 0 auto; padding: 16px 14px 48px; }
+.intro, .card {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 16px;
+  margin: 0 0 14px;
+  box-shadow: 0 1px 2px rgba(15, 40, 50, 0.06);
+}
+.intro h2, .section-label {
+  margin: 0 0 8px;
+  font-size: 15px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--water);
+}
+.intro p { margin: 0 0 10px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+.chips span {
+  background: var(--chip);
+  color: var(--water);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 13px;
+}
+.jumps { list-style: none; margin: 0; padding: 0; }
+.jumps li { border-top: 1px solid var(--line); }
+.jumps a {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  text-decoration: none;
+  color: var(--ink);
+}
+.jumps a:hover { color: var(--water); }
+.jumps small { color: var(--muted); white-space: nowrap; }
+.section-label { margin: 22px 4px 10px; }
+.kicker {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.card h2 { margin: 4px 0 0; font-size: 26px; line-height: 1.15; }
+.community { margin: 4px 0 0; color: var(--muted); }
+.price {
+  margin: 10px 0 0;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--water);
+}
+.badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.badge {
+  font-size: 13px;
+  background: var(--sand);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+.badge.warn { background: var(--warn-bg); color: var(--warn); }
+.gallery { margin: 14px 0 4px; }
+.hero {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 12px;
+  background: var(--line);
+}
+figcaption {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.thumbs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 8px 0 4px;
+  scroll-snap-type: x mandatory;
+}
+.thumbs img {
+  width: 46%;
+  min-width: 148px;
+  height: 104px;
+  object-fit: cover;
+  border-radius: 10px;
+  scroll-snap-align: start;
+  flex: 0 0 auto;
+  background: var(--line);
+}
+.facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 12px;
+  margin: 12px 0;
+}
+.facts div {
+  background: var(--sand);
+  border-radius: 10px;
+  padding: 8px 10px;
+}
+.facts dt { margin: 0; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+.facts dd { margin: 2px 0 0; font-weight: 650; }
+.card p { margin: 10px 0 0; }
+.card .edge-note {
+  background: var(--warn-bg);
+  color: var(--warn);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+.actions { display: flex; flex-direction: column; gap: 8px; margin-top: 14px; }
+.btn {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  background: var(--water);
+  color: #fff;
+  border-radius: 12px;
+  padding: 14px 12px;
+  font-weight: 650;
+}
+.btn.secondary { background: #fff; color: var(--water); border: 1.5px solid var(--water); }
+.btn.ghost { background: transparent; color: var(--water-2); border: 0; padding: 8px 12px; font-weight: 600; }
+footer.colophon {
+  color: var(--muted);
+  font-size: 14px;
+  padding: 4px 6px 0;
+}
+footer.colophon p { margin: 0 0 8px; }
+</style>
+</head>
+<body>
+<header class="topbar">
+<p class="eyebrow">December 5, 2026</p>
+<h1>9 new waterfront houses near the Navion office</h1>
+</header>
+<main>
+<section class="intro">
+<h2>The shortlist</h2>
+<p>Single-family houses still for sale on December 5, 2026, built in 2025 or later, listed at $1.5 million or less, and within about a 90-minute drive of Navion Senior Living at 5430 Wade Park Blvd, Raleigh, next to Wade Cafe.</p>
+<div class="chips">
+<span>2 stories or more</span>
+<span>3+ bedrooms</span>
+<span>2.5+ baths</span>
+<span>2,000+ sq ft</span>
+<span>Waterfront or a water view</span>
+<span>Ponds count</span>
+<span>No townhomes or condos</span>
+</div>
+<p>Homes are in drive-time order, closest first. Times are a no-traffic driving estimate checked December 5, 2026. They do not include Saturday traffic.</p>
+<p>The large photo is each listing's main picture. On several houses that picture shows the front, a rendering, or the same floor plan on a different lot. Open the listing for the full gallery, and call the agent before you drive. A house can go under contract the same day.</p>
+<ol class="jumps">
+<li><a href="#cobbler"><span>Fuquay-Varina · Cobbler View</span><small>$1,475,000 · 35 min</small></a></li>
+<li><a href="#bealy"><span>Zebulon · Bealy Farm</span><small>$1,175,000 · 43 min</small></a></li>
+<li><a href="#dove1123"><span>Youngsville · 1123 Dovefield</span><small>$965,000 · 46 min</small></a></li>
+<li><a href="#dove1121"><span>Youngsville · 1121 Dovefield</span><small>$1,025,000 · 46 min</small></a></li>
+<li><a href="#peach"><span>Louisburg · Peach Orchard</span><small>$1,450,000 · 59 min</small></a></li>
+<li><a href="#bason3490"><span>Mebane · 3490 Bason</span><small>$699,000 · 61 min</small></a></li>
+<li><a href="#bason3526"><span>Mebane · 3526 Bason</span><small>$849,000 · 61 min</small></a></li>
+<li><a href="#waterstone"><span>Henderson · Kerr Lake</span><small>$879,900 · 87 min</small></a></li>
+<li><a href="#watauga"><span>Aberdeen · Legacy Lakes</span><small>$589,952 · 89 min</small></a></li>
+</ol>
+</section>
+
+<p class="section-label">Inside the drive</p>
+
+<article class="card" id="cobbler">
+<p class="kicker">Fuquay-Varina · Wake County · about 35 minutes</p>
+<h2>3830 Cobbler View Way</h2>
+<p class="community">McLaurin Farm · 27526</p>
+<p class="price">$1,475,000</p>
+<div class="badges"><span class="badge">For sale</span><span class="badge">To be built · 2026</span></div>
+<figure class="gallery">
+<img class="hero" src="https://photos.zillowstatic.com/fp/ff1e8fd5f3cb5d51aa4b3b6d536adbd8-cc_ft_960.jpg" alt="Listing photo 1 of 3830 Cobbler View Way, Fuquay-Varina">
+<figcaption>Listing's main photo. The house is not built yet, so this is a rendering.</figcaption>
+<div class="thumbs">
+<img src="https://photos.zillowstatic.com/fp/ce229605c9479ccbd1fcdb5e3eec145a-cc_ft_960.jpg" alt="Listing photo 2 of 3830 Cobbler View Way, Fuquay-Varina">
+</div>
+</figure>
+<dl class="facts">
+<div><dt>Bedrooms</dt><dd>4</dd></div>
+<div><dt>Baths</dt><dd>3 full, 2 half</dd></div>
+<div><dt>Living area</dt><dd>4,322 sq ft</dd></div>
+<div><dt>Stories</dt><dd>3</dd></div>
+<div><dt>Year</dt><dd>2026</dd></div>
+<div><dt>Lot</dt><dd>1.43 acres</dd></div>
+</dl>
+<p>A private pond is on this lot. The listing marks it waterfront, with a pond view, plus wetlands and pond on lot.</p>
+<p>Triple A Homes. Finishes can still be chosen. The third level is a finished walk-out basement of 1,121 sq ft, under 3,201 sq ft on two floors. HOA $125 a month. MLS 10185027.</p>
+<div class="actions">
+<a class="btn" href="https://www.zillow.com/homedetails/3830-Cobbler-View-Way-Fuquay-Varina-NC-27526/446222617_zpid/" target="_blank" rel="noopener">Open the Zillow listing</a>
+<a class="btn secondary" href="https://doorifymls.com/properties/NC/Fuquay-Varina/27526/10277/3830-cobbler-view-way-fuquay-varina-nc-27526/787978359" target="_blank" rel="noopener">Open the Doorify page</a>
+<a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;origin=5430+Wade+Park+Blvd,+Raleigh,+NC+27607&amp;destination=3830+Cobbler+View+Way,+Fuquay-Varina,+NC+27526" target="_blank" rel="noopener">Directions from the office</a>
+</div>
+</article>
+
+<article class="card" id="bealy">
+<p class="kicker">Zebulon · Franklin County · about 43 minutes</p>
+<h2>40 Bealy Farm Rd</h2>
+<p class="community">Bealy Farm · gated, four homes · 27597</p>
+<p class="price">$1,175,000</p>
+<div class="badges"><span class="badge">For sale</span><span class="badge">2026 custom</span></div>
+<figure class="gallery">
+<img class="hero" src="https://photos.zillowstatic.com/fp/70f3846c044c913035f20d649c8d2ee3-cc_ft_960.jpg" alt="Listing photo 1 of 40 Bealy Farm Road, Zebulon">
+<figcaption>Listing's main photo. The first public frames are the house and interiors. The pond is described in the remarks.</figcaption>
+<div class="thumbs">
+<img src="https://photos.zillowstatic.com/fp/7195a4f7d3ed61ebaf31ed9f8078df9a-cc_ft_576.jpg" alt="Listing photo 2 of 40 Bealy Farm Road, Zebulon">
+<img src="https://photos.zillowstatic.com/fp/99b117bf98e5bb3a959cc34f89d070f9-cc_ft_576.jpg" alt="Listing photo 3 of 40 Bealy Farm Road, Zebulon">
+<img src="https://photos.zillowstatic.com/fp/61576df2b70967290da5cc6db96e882a-cc_ft_576.jpg" alt="Listing photo 4 of 40 Bealy Farm Road, Zebulon">
+<img src="https://photos.zillowstatic.com/fp/a9eef18d620eb965c1587967d9c88c94-cc_ft_576.jpg" alt="Listing photo 5 of 40 Bealy Farm Road, Zebulon">
+</div>
+</figure>
+<dl class="facts">
+<div><dt>Bedrooms</dt><dd>4</dd></div>
+<div><dt>Baths</dt><dd>3 full, 1 half</dd></div>
+<div><dt>Living area</dt><dd>4,175 sq ft</dd></div>
+<div><dt>Stories</dt><dd>2</dd></div>
+<div><dt>Year</dt><dd>2026</dd></div>
+<div><dt>Lot</dt><dd>1.3 acres</dd></div>
+</dl>
+<p>The remarks describe a panoramic view of a private pond with a dock, from the porch and from almost every room. The view field is Pond. Zillow includes a waterfront lot feature. Another copy of the listing sets the waterfront yes/no flag to no and still describes the pond and the dock.</p>
+<p>BH Construction. Main-floor living, three bedrooms upstairs, a wraparound porch, and a 3-car garage. One headline says 2.3 acres. The remarks say 1.3. HOA $2,000 a year. The drive time is to the community gate on Rossie Jones Road. MLS 10179859.</p>
+<div class="actions">
+<a class="btn" href="https://www.zillow.com/homedetails/40-Bealy-Farm-Rd-Zebulon-NC-27597/463841707_zpid/" target="_blank" rel="noopener">Open the Zillow listing</a>
+<a class="btn secondary" href="https://www.landandluxury.com/homes/40-Bealy-Farm-Road/Zebulon/NC/27597/178783453/" target="_blank" rel="noopener">Open another listing page</a>
+<a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;origin=5430+Wade+Park+Blvd,+Raleigh,+NC+27607&amp;destination=40+Bealy+Farm+Rd,+Zebulon,+NC+27597" target="_blank" rel="noopener">Directions from the office</a>
+</div>
+</article>
+
+<article class="card" id="dove1123">
+<p class="kicker">Youngsville · Granville County · about 46 minutes</p>
+<h2>1123 Dovefield Ln</h2>
+<p class="community">Silverleaf · 27596 · next door to 1121</p>
+<p class="price">$965,000</p>
+<div class="badges"><span class="badge">For sale</span><span class="badge">2026 Parade home</span></div>
+<figure class="gallery">
+<img class="hero" src="https://photos.zillowstatic.com/fp/e702aef35b515ce3bfab4c515b6074e7-cc_ft_960.jpg" alt="Listing photo 1 of 1123 Dovefield Lane, Youngsville">
+<figcaption>Listing's main photo. The public page did not label a pond frame.</figcaption>
+<div class="thumbs">
+<img src="https://photos.zillowstatic.com/fp/a1b019f276f1af27c428e2fe1f5385d8-cc_ft_576.jpg" alt="Listing photo 2 of 1123 Dovefield Lane, Youngsville">
+<img src="https://photos.zillowstatic.com/fp/28a7974d148ba0672475e747dde8259f-cc_ft_576.jpg" alt="Listing photo 3 of 1123 Dovefield Lane, Youngsville">
+</div>
+</figure>
+<dl class="facts">
+<div><dt>Bedrooms</dt><dd>4</dd></div>
+<div><dt>Baths</dt><dd>4 full, 1 half</dd></div>
+<div><dt>Living area</dt><dd>3,352 sq ft</dd></div>
+<div><dt>Stories</dt><dd>2</dd></div>
+<div><dt>Year</dt><dd>2026</dd></div>
+<div><dt>Lot</dt><dd>1 acre</dd></div>
+</dl>
+<p>Lot features include pond on lot and waterfront. The named view is trees and woods, so this reads as a pond at the property with a wooded outlook.</p>
+<p>Russin Homes, Bronze Parade winner. Primary suite on the main floor. Three bedrooms and a game room upstairs. Screened porch. Well and septic. HOA $59 a month. The MLS still tags it under construction. Zillow listing updated November 9, 2026. MLS 10129696.</p>
+<div class="actions">
+<a class="btn" href="https://www.zillow.com/homedetails/1123-Dovefield-Ln-Youngsville-NC-27596/249241565_zpid/" target="_blank" rel="noopener">Open the Zillow listing</a>
+<a class="btn secondary" href="https://doorifymls.com/properties/NC/Youngsville/27596/10277/1123-dovefield-lane-youngsville-nc-27596/643461461" target="_blank" rel="noopener">Open the Doorify page</a>
+<a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;origin=5430+Wade+Park+Blvd,+Raleigh,+NC+27607&amp;destination=1123+Dovefield+Ln,+Youngsville,+NC+27596" target="_blank" rel="noopener">Directions from the office</a>
+</div>
+</article>
+
+<article class="card" id="dove1121">
+<p class="kicker">Youngsville · Granville County · about 46 minutes</p>
+<h2>1121 Dovefield Ln</h2>
+<p class="community">Silverleaf · 27596 · next door to 1123</p>
+<p class="price">$1,025,000</p>
+<div class="badges"><span class="badge">For sale</span><span class="badge">2026 Parade home</span></div>
+<figure class="gallery">
+<img class="hero" src="https://photos.zillowstatic.com/fp/a07519d47b7e507a54de117797d1cd2e-cc_ft_960.jpg" alt="Listing photo 1 of 1121 Dovefield Lane, Youngsville">
+<figcaption>Listing's main photo. The public page did not label a pond frame.</figcaption>
+<div class="thumbs">
+<img src="https://photos.zillowstatic.com/fp/767e5948e5ed988a9d7a30d5272e6287-cc_ft_576.jpg" alt="Listing photo 2 of 1121 Dovefield Lane, Youngsville">
+<img src="https://photos.zillowstatic.com/fp/12ff765273b50e71d1f5558e077bb6c3-cc_ft_576.jpg" alt="Listing photo 3 of 1121 Dovefield Lane, Youngsville">
+</div>
+</figure>
+<dl class="facts">
+<div><dt>Bedrooms</dt><dd>4</dd></div>
+<div><dt>Baths</dt><dd>4 full</dd></div>
+<div><dt>Living area</dt><dd>3,455 sq ft</dd></div>
+<div><dt>Stories</dt><dd>2</dd></div>
+<div><dt>Year</dt><dd>2026</dd></div>
+<div><dt>Lot</dt><dd>0.92 acre</dd></div>
+</dl>
+<p>Lot features include pond on lot and waterfront. The named view is trees and woods, the same pattern as 1123 next door.</p>
+<p>Russin Homes, 2026 Parade of Homes. Owner's suite and a guest suite on the main floor. Two more bedrooms and a game room upstairs. Screened porch. Well and septic. HOA $59 a month. The MLS still tags it under construction. Zillow listing updated October 27, 2026. MLS 10117212.</p>
+<div class="actions">
+<a class="btn" href="https://www.zillow.com/homedetails/1121-Dovefield-Ln-Youngsville-NC-27596/249241564_zpid/" target="_blank" rel="noopener">Open the Zillow listing</a>
+<a class="btn secondary" href="https://doorifymls.com/properties/NC/Youngsville/27596/10277/1121-dovefield-lane-youngsville-nc-27596/627163878" target="_blank" rel="noopener">Open the Doorify page</a>
+<a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;origin=5430+Wade+Park+Blvd,+Raleigh,+NC+27607&amp;destination=1121+Dovefield+Ln,+Youngsville,+NC+27596" target="_blank" rel="noopener">Directions from the office</a>
+</div>
+</article>
+
+<article class="card" id="peach">
+<p class="kicker">Louisburg · Franklin County · about 59 minutes</p>
+<h2>810 Peach Orchard Rd</h2>
+<p class="community">Not in a subdivision · 27549</p>
+<p class="price">$1,450,000</p>
+<div class="badges"><span class="badge">For sale</span><span class="badge">To be built · 2027</span></div>
+<figure class="gallery">
+<img class="hero" src="https://photos.zillowstatic.com/fp/e5e117626ee1e2a189ebae0556708f35-cc_ft_960.jpg" alt="Listing photo 1 for the Payton plan marketed at 810 Peach Orchard Road, Louisburg">
+<figcaption>These photos are a Payton plan already built on another site. They do not show this lot or this pond.</figcaption>
+<div class="thumbs">
+<img src="https://photos.zillowstatic.com/fp/cd65f5a10991a3d3055d7a2abad446f2-cc_ft_576.jpg" alt="Listing photo 2 for the Payton plan marketed at 810 Peach Orchard Road">
+<img src="https://photos.zillowstatic.com/fp/339fbcab01ee2f6d0bbc8e8989e8b175-cc_ft_576.jpg" alt="Listing photo 3 for the Payton plan marketed at 810 Peach Orchard Road">
+<img src="https://photos.zillowstatic.com/fp/36b1fe84890b963c43e72fe1b29f81c8-cc_ft_576.jpg" alt="Listing photo 4 for the Payton plan marketed at 810 Peach Orchard Road">
+<img src="https://photos.zillowstatic.com/fp/9ce64b7beabe6598b32b2d31e48a48e6-cc_ft_576.jpg" alt="Listing photo 5 for the Payton plan marketed at 810 Peach Orchard Road">
+</div>
+</figure>
+<dl class="facts">
+<div><dt>Bedrooms</dt><dd>4</dd></div>
+<div><dt>Baths</dt><dd>5 full, 1 half</dd></div>
+<div><dt>Living area</dt><dd>4,568 sq ft</dd></div>
+<div><dt>Stories</dt><dd>2</dd></div>
+<div><dt>Year</dt><dd>2027</dd></div>
+<div><dt>Lot</dt><dd>2.44 acres</dd></div>
+</dl>
+<p>A private pond is on the lot, described as a view of your own pond. Lot features include pond on lot and waterfront, and the view field is Pond.</p>
+<p>Pine State Signature Homes, Payton plan. Construction has not started, and the plan can still be personalized. No HOA. MLS 10204507.</p>
+<div class="actions">
+<a class="btn" href="https://www.zillow.com/homedetails/810-Peach-Orchard-Rd-Louisburg-NC-27549/466750712_zpid/" target="_blank" rel="noopener">Open the Zillow listing</a>
+<a class="btn secondary" href="https://navigaterealty.com/listing/triangle/10204507/Louisburg/810-Peach-Orchard-Road/" target="_blank" rel="noopener">Open the Navigate page</a>
+<a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;origin=5430+Wade+Park+Blvd,+Raleigh,+NC+27607&amp;destination=810+Peach+Orchard+Rd,+Louisburg,+NC+27549" target="_blank" rel="noopener">Directions from the office</a>
+</div>
+</article>
+
+<article class="card" id="bason3490">
+<p class="kicker">Mebane · Alamance County · about 61 minutes</p>
+<h2>3490 Bason Rd</h2>
+<p class="community">Havenwood · Graham-Mebane Lake · 27302</p>
+<p class="price">$699,000</p>
+<div class="badges"><span class="badge">For sale</span><span class="badge">2026</span></div>
+<figure class="gallery">
+<img class="hero" src="https://photos.zillowstatic.com/fp/39b19fe669f78a1503f1b14256d9453c-cc_ft_960.jpg" alt="Listing photo 1 of 3490 Bason Road, Mebane">
+<figcaption>Listing's main photo. The gallery is not captioned, so this frame may be the house.</figcaption>
+<div class="thumbs">
+<img src="https://photos.zillowstatic.com/fp/54658c8737c4f3d585df5ed69e3a279b-cc_ft_576.jpg" alt="Listing photo 2 of 3490 Bason Road, Mebane">
+<img src="https://photos.zillowstatic.com/fp/6057d64148cfde6f72e88b89c2e9e0c0-cc_ft_576.jpg" alt="Listing photo 3 of 3490 Bason Road, Mebane">
+<img src="https://photos.zillowstatic.com/fp/2339bafa6e99664efff705d9df087157-cc_ft_576.jpg" alt="Listing photo 4 of 3490 Bason Road, Mebane">
+<img src="https://photos.zillowstatic.com/fp/2a19161fd79642f5509b9eb80d6a1537-cc_ft_576.jpg" alt="Listing photo 5 of 3490 Bason Road, Mebane">
+</div>
+</figure>
+<dl class="facts">
+<div><dt>Bedrooms</dt><dd>4</dd></div>
+<div><dt>Baths</dt><dd>3</dd></div>
+<div><dt>Living area</dt><dd>2,458 sq ft</dd></div>
+<div><dt>Stories</dt><dd>2</dd></div>
+<div><dt>Year</dt><dd>2026</dd></div>
+<div><dt>Lot</dt><dd>2 acres</dd></div>
+</dl>
+<p>The remarks say the lot overlooks Graham-Mebane Lake and the covered back patio has water views. Fields also say lake on lot, lakefront, and lake privileges. One feed contains the phrase not on waterfront beside the lake-privileges line, so the shoreline is worth a look in person. 3526 Bason Road, the next house, is the clearer lake-front listing.</p>
+<p>Two-story living room, bedrooms upstairs, wraparound porch, 2-car garage. Well and septic. No HOA. Price cut to $699,000 on November 3, 2026. Remarks mention a $10,000 builder closing credit. Reference photos of a finished example were pointed at 7242 Shoe Road, Burlington. MLS 1225382.</p>
+<div class="actions">
+<a class="btn" href="https://www.zillow.com/homedetails/3490-Bason-Rd-Mebane-NC-27302/461350292_zpid/" target="_blank" rel="noopener">Open the Zillow listing</a>
+<a class="btn secondary" href="https://navigaterealty.com/listing/triangle/10175802/Mebane/3490-Bason-Road/" target="_blank" rel="noopener">Open the Navigate page</a>
+<a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;origin=5430+Wade+Park+Blvd,+Raleigh,+NC+27607&amp;destination=3490+Bason+Rd,+Mebane,+NC+27302" target="_blank" rel="noopener">Directions from the office</a>
+</div>
+</article>
+
+<article class="card" id="bason3526">
+<p class="kicker">Mebane · Alamance County · about 61 minutes</p>
+<h2>3526 Bason Rd</h2>
+<p class="community">Havenwood · Graham-Mebane Lake · 27302</p>
+<p class="price">$849,000</p>
+<div class="badges"><span class="badge">For sale</span><span class="badge">Under construction</span></div>
+<figure class="gallery">
+<img class="hero" src="https://photos.zillowstatic.com/fp/37465772f7bde469636382602b7768f8-cc_ft_960.jpg" alt="Listing photo 1 of 3526 Bason Road, Mebane">
+<figcaption>Listing's main photo. The remarks say the pictures are a prior build of this plan plus a rendering, not this lakeside lot.</figcaption>
+<div class="thumbs">
+<img src="https://photos.zillowstatic.com/fp/7d3e0089a4d04932433147bb6f810bba-cc_ft_576.jpg" alt="Listing photo 2 of 3526 Bason Road, Mebane">
+<img src="https://photos.zillowstatic.com/fp/e9bc420087a035976777ec7ed0e9b447-cc_ft_576.jpg" alt="Listing photo 3 of 3526 Bason Road, Mebane">
+<img src="https://photos.zillowstatic.com/fp/9da00cb6031aee799095ad1d8f3958a9-cc_ft_576.jpg" alt="Listing photo 4 of 3526 Bason Road, Mebane">
+<img src="https://photos.zillowstatic.com/fp/777933c6a624350b5e9b0f6adb0b2051-cc_ft_576.jpg" alt="Listing photo 5 of 3526 Bason Road, Mebane">
+</div>
+</figure>
+<dl class="facts">
+<div><dt>Bedrooms</dt><dd>4</dd></div>
+<div><dt>Baths</dt><dd>3 full</dd></div>
+<div><dt>Living area</dt><dd>3,305 sq ft</dd></div>
+<div><dt>Stories</dt><dd>2</dd></div>
+<div><dt>Year</dt><dd>2026</dd></div>
+<div><dt>Lot</dt><dd>2.7 acres</dd></div>
+</dl>
+<p>The 2.7-acre lot has frontage and access on Graham-Mebane Lake, with a water view from the covered rear porch. Listing fields say lake front, waterfront, and a water view.</p>
+<p>Estimated completion December 2026. Permitted as 4 bedrooms because of the septic system. Two upstairs bonus rooms have closets and a full bath. Side-entry 2-car garage. Well and septic. No HOA. MLS 10185737.</p>
+<div class="actions">
+<a class="btn" href="https://www.zillow.com/homedetails/3526-Bason-Rd-Mebane-NC-27302/464489212_zpid/" target="_blank" rel="noopener">Open the Zillow listing</a>
+<a class="btn secondary" href="https://navigaterealty.com/listing/triangle/10185737/Mebane/3526-Bason-Road/" target="_blank" rel="noopener">Open the Navigate page</a>
+<a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;origin=5430+Wade+Park+Blvd,+Raleigh,+NC+27607&amp;destination=3526+Bason+Rd,+Mebane,+NC+27302" target="_blank" rel="noopener">Directions from the office</a>
+</div>
+</article>
+
+<p class="section-label">Close to the 90-minute line</p>
+
+<article class="card" id="waterstone">
+<p class="kicker">Henderson · Vance County · about 87 minutes</p>
+<h2>1100 Waterstone Ln</h2>
+<p class="community">The Peninsula at Kerr Lake · gated · 27537</p>
+<p class="price">$879,900</p>
+<div class="badges"><span class="badge">For sale</span><span class="badge">Built 2025</span><span class="badge warn">Near the drive limit</span></div>
+<figure class="gallery">
+<img class="hero" src="https://photos.zillowstatic.com/fp/b886cc6d785a053d40a2d5a4bc6490dd-cc_ft_960.jpg" alt="Listing photo 1 of 1100 Waterstone Lane, Henderson">
+<figcaption>Listing's main photo. The gallery has 62 photos, and the public frames are not captioned. The shoreline may be further in.</figcaption>
+<div class="thumbs">
+<img src="https://photos.zillowstatic.com/fp/8adcdf78d50ccca8f044664c4ae1eb90-cc_ft_576.jpg" alt="Listing photo 2 of 1100 Waterstone Lane, Henderson">
+<img src="https://photos.zillowstatic.com/fp/615dab48cf2bd200c64d4cd11d86dd86-cc_ft_576.jpg" alt="Listing photo 3 of 1100 Waterstone Lane, Henderson">
+<img src="https://photos.zillowstatic.com/fp/1eadcae6fc948eab71709b21f2f8f5c3-cc_ft_576.jpg" alt="Listing photo 4 of 1100 Waterstone Lane, Henderson">
+<img src="https://photos.zillowstatic.com/fp/249350223cdef11bc2cf803fd5bbd7d8-cc_ft_576.jpg" alt="Listing photo 5 of 1100 Waterstone Lane, Henderson">
+</div>
+</figure>
+<dl class="facts">
+<div><dt>Bedrooms</dt><dd>3</dd></div>
+<div><dt>Baths</dt><dd>3.5</dd></div>
+<div><dt>Living area</dt><dd>2,990 sq ft</dd></div>
+<div><dt>Stories</dt><dd>2</dd></div>
+<div><dt>Year</dt><dd>2025</dd></div>
+<div><dt>Drive</dt><dd>About 67 miles</dd></div>
+</dl>
+<p class="edge-note">About 87 minutes with no traffic, and about 67 miles. A busy Saturday could push this past 90 minutes.</p>
+<p>Lakefront on Kerr Lake, with a private dock permit already in place. The listed view is trees and woods, so the water is at the lot, with woods in the view.</p>
+<p>Trabar Homes. All three bedrooms are on the main level. The second floor is a finished bonus room, study, and full bath. The MLS stories field is 2, and the levels are also tagged one-and-one-half. About 1,100 sq ft is unfinished walk-in space. Screened rear porch and covered front porch. HOA about $700 a year. MLS 10128988.</p>
+<div class="actions">
+<a class="btn" href="https://www.zillow.com/homedetails/1100-Waterstone-Ln-Henderson-NC-27537/457619570_zpid/" target="_blank" rel="noopener">Open the Zillow listing</a>
+<a class="btn secondary" href="https://www.landandluxury.com/homes/1100-Waterstone-Lane/Henderson/NC/27537/169131420/" target="_blank" rel="noopener">Open another listing page</a>
+<a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;origin=5430+Wade+Park+Blvd,+Raleigh,+NC+27607&amp;destination=1100+Waterstone+Ln,+Henderson,+NC+27537" target="_blank" rel="noopener">Directions from the office</a>
+</div>
+</article>
+
+<article class="card" id="watauga">
+<p class="kicker">Aberdeen · Moore County · about 89 minutes</p>
+<h2>625 Watauga Ln</h2>
+<p class="community">Legacy Lakes · 28315</p>
+<p class="price">$589,952</p>
+<div class="badges"><span class="badge">For sale</span><span class="badge">2026</span><span class="badge warn">Near the drive limit</span></div>
+<figure class="gallery">
+<img class="hero" src="https://photos.zillowstatic.com/fp/a87a96f0c07db8c4c9114e1093b53269-cc_ft_960.jpg" alt="Listing photo 1 of 625 Watauga Lane, Aberdeen">
+<figcaption>Listing's main photo. A separate lake frame was not identified in the page text.</figcaption>
+<div class="thumbs">
+<img src="https://photos.zillowstatic.com/fp/774484f018c84ba49f035d2384955dde-cc_ft_576.jpg" alt="Listing photo 2 of 625 Watauga Lane, Aberdeen">
+<img src="https://photos.zillowstatic.com/fp/094f94764ad873e82e6c4781cb81f203-cc_ft_576.jpg" alt="Listing photo 3 of 625 Watauga Lane, Aberdeen">
+<img src="https://photos.zillowstatic.com/fp/a68152e56217904376fb3e0eae8d4f6c-cc_ft_576.jpg" alt="Listing photo 4 of 625 Watauga Lane, Aberdeen">
+<img src="https://photos.zillowstatic.com/fp/d2580f4b0a11f776b3942279030bf526-cc_ft_576.jpg" alt="Listing photo 5 of 625 Watauga Lane, Aberdeen">
+</div>
+</figure>
+<dl class="facts">
+<div><dt>Bedrooms</dt><dd>4</dd></div>
+<div><dt>Baths</dt><dd>3 full</dd></div>
+<div><dt>Living area</dt><dd>2,921 sq ft</dd></div>
+<div><dt>Stories</dt><dd>2</dd></div>
+<div><dt>Year</dt><dd>2026</dd></div>
+<div><dt>Lot</dt><dd>0.20 acre</dd></div>
+</dl>
+<p class="edge-note">About 89 minutes with no traffic, and about 71 miles. A busy Saturday could push this past 90 minutes.</p>
+<p>Lake view across a short stretch of golf course to a perennial pond just east of the lot. The house looks toward the water. The lot itself stops short of the bank. The MLS view is golf course, lake, and water, and the builder card calls this homesite golf course plus lake view.</p>
+<p>Caviness and Cates, Cedar Hill plan, lot 572. The primary suite and the other three bedrooms are on the second floor. HOA about $142 a month. The price rose by $452 on December 2, 2026. Tour times were offered for December 7 to 10. MLS 100567520.</p>
+<div class="actions">
+<a class="btn" href="https://www.zillow.com/homedetails/625-Watauga-Ln-Aberdeen-NC-28315/461655275_zpid/" target="_blank" rel="noopener">Open the Zillow listing</a>
+<a class="btn secondary" href="https://www.cavinessandcates.com/new-homes/nc/aberdeen/legacy-lakes/6274/625-watauga-lane/1742191/" target="_blank" rel="noopener">Open the builder page</a>
+<a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;origin=5430+Wade+Park+Blvd,+Raleigh,+NC+27607&amp;destination=625+Watauga+Ln,+Aberdeen,+NC+28315" target="_blank" rel="noopener">Directions from the office</a>
+</div>
+</article>
+
+<footer class="colophon">
+<p>Left off this page: townhomes, condos, houses built before 2025, prices over $1,500,000, fewer than 3 bedrooms, fewer than 2.5 bathrooms, under 2,000 square feet, one-story houses, and any lot that was not shown to be on the water or looking at water. Pending and sold houses are left off. A pond on the lot counts.</p>
+<p>Personal shortlist compiled December 5, 2026 from active listing pages. Prices, photos, and availability change. Drive times are uncongested routes, not a live traffic prediction. Confirm the water, the build status, and that the house is still for sale before you go.</p>
+</footer>
+</main>
+</body>
+</html>
